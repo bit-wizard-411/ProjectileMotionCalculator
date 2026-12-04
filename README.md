@@ -3,45 +3,43 @@ A Java console-based application that calculates the range, maximum height, and 
 
 Features
 
-Calculates horizontal range in meters.
+--------------------INPUT--------------------
 
-Calculates maximum height in meters.
+- Accepts initial velocity in meters per second (m/s).
+- Accepts launch angle in degrees.
 
-Calculates time of flight in seconds.
 
-Accepts initial velocity in meters per second (m/s).
+--------------------OUTPUT--------------------
 
-Accepts launch angle in degrees.
+- Calculates horizontal range in meters.
+- Calculates maximum height in meters.
+- Calculates time of flight in seconds.
+
 
 Rounds calculated results to two decimal places.
 
 Technologies Used
 
-Java
-
-Java Math Library
-
-Java Scanner
-
-BigDecimal
+- Java
+- Java Math Library
+- Java Scanner
+- BigDecimal
 
 Physics Assumptions
 
 The calculator uses the following assumptions:
 
-Air resistance is disregarded.
-
-Gravitational acceleration is constant at 9.81 m/s².
-
-The projectile lands at the same height from which it was launched.
+- Air resistance is disregarded.
+- Gravitational acceleration is constant at 9.81 m/s².
+- The projectile lands at the same height from which it was launched.
 
 How to Run
 
 Requirements: Java Development Kit (JDK).
 
-Clone or download this repository.
+- Clone or download this repository.
 
-Open a terminal in the folder containing ProjectileMotionCalculator.java.
+- Open a terminal in the folder containing ProjectileMotionCalculator.java.
 
 Compile the program:
 
@@ -58,15 +56,12 @@ Example
 Input:
 
 Initial Velocity: 20 m/s
-
 Launch Angle: 45 degrees
 
 Expected Output:
 
 Range: 40.77 meters
-
 Maximum Height: 10.19 meters
-
 Time of Flight: 2.88 seconds
 
 Author

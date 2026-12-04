@@ -41,15 +41,15 @@ Requirements: Java Development Kit (JDK).
 
 - Open a terminal in the folder containing ProjectileMotionCalculator.java.
 
-Compile the program:
+- Compile the program:
 
-javac ProjectileMotionCalculator.java
+  javac ProjectileMotionCalculator.java
 
-Run the program:
+- Run the program:
 
-java ProjectileMotionCalculator
+  java ProjectileMotionCalculator
 
-Enter the initial velocity and launch angle when prompted.
+- Enter the initial velocity and launch angle when prompted.
 
 Example
 
@@ -70,5 +70,4 @@ Time of Flight: 2.88 seconds
 Author
 
 Armand Boy Crispo
-
 GitHub: bit-wizard-411

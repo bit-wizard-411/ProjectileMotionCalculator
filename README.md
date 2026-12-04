@@ -56,12 +56,15 @@ Example
 Input:
 
 Initial Velocity: 20 m/s
+
 Launch Angle: 45 degrees
 
 Expected Output:
 
 Range: 40.77 meters
+
 Maximum Height: 10.19 meters
+
 Time of Flight: 2.88 seconds
 
 Author

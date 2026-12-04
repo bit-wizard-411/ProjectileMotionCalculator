@@ -1,0 +1,2 @@
+# ProjectileMotionCalculator
+This is a simple projectile motion calculator that calculates the range, maximum height of trajectory and time of flight of a projectile, provided the initial velocity and launch angle as its input variables.
